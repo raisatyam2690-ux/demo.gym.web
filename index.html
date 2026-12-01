@@ -1,0 +1,680 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HYPER MUSCLE | Strength, Conditioning & Transformation</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: #09090b;
+      color: #f4f4f5;
+    }
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Oswald', sans-serif;
+    }
+    .glass-card {
+      background: rgba(24, 24, 27, 0.86);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    .gold-glow {
+      box-shadow: 0 0 28px rgba(234, 179, 8, 0.24);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-yellow-500 selection:text-zinc-950">
+
+  <!-- Top Navbar -->
+  <header class="sticky top-0 z-40 bg-zinc-950/90 backdrop-blur-md border-b border-zinc-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-2.5">
+        <span class="w-9 h-9 rounded-lg bg-yellow-500 text-zinc-950 font-display font-bold text-xl flex items-center justify-center">H</span>
+        <span class="font-display text-2xl font-bold tracking-wider text-white">HYPER <span class="text-yellow-500">MUSCLE</span></span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-zinc-300">
+        <a href="#zones" class="hover:text-yellow-400 transition">Zones</a>
+        <a href="#transformation" class="hover:text-yellow-400 transition">Programs</a>
+        <a href="#timings" class="hover:text-yellow-400 transition">Timings</a>
+        <a href="#plans" class="hover:text-yellow-400 transition">Plans</a>
+        <a href="#calculator" class="hover:text-yellow-400 transition">Goal Check</a>
+        <a href="#faq" class="hover:text-yellow-400 transition">FAQ</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="#booking" class="hidden sm:inline-block bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-white text-sm font-semibold px-4 py-2 rounded-lg transition">
+          Free Trial
+        </a>
+        <a href="#plans" class="bg-yellow-500 hover:bg-yellow-400 text-zinc-950 text-sm font-bold px-4 py-2 rounded-lg transition">
+          Join Now
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 1. Hero Section -->
+  <section class="relative overflow-hidden py-20 sm:py-28 px-4 sm:px-6 border-b border-zinc-900">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_rgba(234,179,8,0.16),_transparent_55%)] pointer-events-none"></div>
+    <div class="max-w-6xl mx-auto grid lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-7">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-yellow-500/10 border border-yellow-500/30 text-yellow-400 text-xs font-semibold uppercase tracking-wider mb-6">
+          <span class="w-2 h-2 rounded-full bg-yellow-400"></span>
+          Strength • Hypertrophy • Conditioning
+        </div>
+        <h1 class="text-5xl sm:text-6xl lg:text-7xl font-bold uppercase tracking-tight leading-[1.03] text-white mb-6">
+          Unleash Your Peak At <span class="text-yellow-500">Hyper Muscle</span>
+        </h1>
+        <p class="text-zinc-400 text-base sm:text-lg max-w-2xl mb-8 leading-relaxed">
+          A high-energy training floor built for serious muscle building, fat loss, athletic conditioning, and structured body transformation—open to beginners, intermediates, and dedicated lifters.
+        </p>
+        <div class="flex flex-wrap gap-4">
+          <a href="#plans" class="bg-yellow-500 hover:bg-yellow-400 text-zinc-950 font-bold px-6 py-3.5 rounded-xl transition gold-glow">
+            View Membership Plans
+          </a>
+          <a href="#booking" class="bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-white font-semibold px-6 py-3.5 rounded-xl transition">
+            Book Trial Pass
+          </a>
+        </div>
+
+        <!-- Key Stats -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-5 mt-12 pt-8 border-t border-zinc-800/80">
+          <div>
+            <p class="font-display text-3xl font-bold text-white">60+</p>
+            <p class="text-xs text-zinc-400 mt-1">Strength & Gym Gear</p>
+          </div>
+          <div>
+            <p class="font-display text-3xl font-bold text-yellow-500">4 Zones</p>
+            <p class="text-xs text-zinc-400 mt-1">Dedicated Workout Areas</p>
+          </div>
+          <div>
+            <p class="font-display text-3xl font-bold text-white">16 Hrs</p>
+            <p class="text-xs text-zinc-400 mt-1">Daily Open Floor</p>
+          </div>
+          <div>
+            <p class="font-display text-3xl font-bold text-emerald-400">1-on-1</p>
+            <p class="text-xs text-zinc-400 mt-1">Form & Diet Guidance</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Highlight Card -->
+      <div class="lg:col-span-5">
+        <div class="glass-card rounded-2xl p-6 sm:p-8 border border-zinc-700/80 relative">
+          <div class="flex items-center justify-between gap-2 mb-6">
+            <div>
+              <span class="text-xs uppercase tracking-widest text-yellow-400 font-bold">Quick Pass</span>
+              <h2 class="text-2xl font-bold uppercase text-white mt-1">Hyper Muscle Access</h2>
+            </div>
+            <span class="px-3 py-1 rounded-full bg-yellow-500/15 text-yellow-300 text-xs font-semibold">Demo Pass</span>
+          </div>
+          <ul class="space-y-3.5 text-sm text-zinc-300 mb-7">
+            <li class="flex items-start gap-3">
+              <span class="text-yellow-400 font-bold">✓</span>
+              <span>Heavy dumbbells, barbells, squat racks & cable stations</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-yellow-400 font-bold">✓</span>
+              <span>Separate cardio deck & functional core conditioning area</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-yellow-400 font-bold">✓</span>
+              <span>Structured beginner onboarding & progressive split plans</span>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="text-yellow-400 font-bold">✓</span>
+              <span>Instant UPI QR pass option & WhatsApp enquiry desk</span>
+            </li>
+          </ul>
+          <button onclick="openPaymentModal('Trial Pass (3 Days)', '₹299')" class="w-full bg-yellow-500 hover:bg-yellow-400 text-zinc-950 font-bold py-3.5 rounded-xl transition">
+            Get 3-Day Trial Pass — ₹299
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Facility Zones -->
+  <section id="zones" class="py-20 px-4 sm:px-6 max-w-6xl mx-auto">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+      <div>
+        <span class="text-yellow-500 text-xs font-bold uppercase tracking-widest">Training Floor</span>
+        <h2 class="text-4xl sm:text-5xl font-bold uppercase text-white mt-1">Specialized Gym Zones</h2>
+      </div>
+      <p class="text-zinc-400 text-sm max-w-md">Every section is organized so you never waste time waiting around during peak hours.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+      <div class="glass-card rounded-2xl p-6">
+        <span class="text-xs font-bold text-yellow-400 uppercase tracking-wider">Zone 01</span>
+        <h3 class="text-2xl font-bold uppercase text-white mt-2 mb-3">Free Weights & Iron</h3>
+        <p class="text-sm text-zinc-400 leading-relaxed">Olympics bars, bumper & calibrated plates, heavy dumbbells, and power racks for raw compound strength.</p>
+      </div>
+      <div class="glass-card rounded-2xl p-6">
+        <span class="text-xs font-bold text-yellow-400 uppercase tracking-wider">Zone 02</span>
+        <h3 class="text-2xl font-bold uppercase text-white mt-2 mb-3">Muscle Machines</h3>
+        <p class="text-sm text-zinc-400 leading-relaxed">Biomechanically smooth chest, back, shoulder, and leg machines to isolate and sculpt target muscles.</p>
+      </div>
+      <div class="glass-card rounded-2xl p-6">
+        <span class="text-xs font-bold text-yellow-400 uppercase tracking-wider">Zone 03</span>
+        <h3 class="text-2xl font-bold uppercase text-white mt-2 mb-3">Cardio & Stamina</h3>
+        <p class="text-sm text-zinc-400 leading-relaxed">Treadmills, spin bikes, and rowing/conditioning setups to build heart health and burn stubborn fat.</p>
+      </div>
+      <div class="glass-card rounded-2xl p-6">
+        <span class="text-xs font-bold text-yellow-400 uppercase tracking-wider">Zone 04</span>
+        <h3 class="text-2xl font-bold uppercase text-white mt-2 mb-3">Functional & Core</h3>
+        <p class="text-sm text-zinc-400 leading-relaxed">Kettlebells, battle ropes, mobility mats, and bodyweight stations for agility, balance, and core power.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Transformation Programs -->
+  <section id="transformation" class="py-20 px-4 sm:px-6 bg-zinc-900/40 border-y border-zinc-900">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-yellow-500 text-xs font-bold uppercase tracking-widest">Goal-Focused Tracks</span>
+        <h2 class="text-4xl sm:text-5xl font-bold uppercase text-white mt-1">Transformation Programs</h2>
+        <p class="text-zinc-400 text-sm mt-3">Clear training structure and realistic weekly milestones based on your current starting point.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-7">
+        <div class="glass-card rounded-2xl p-7">
+          <div class="text-xs font-bold uppercase tracking-wider text-yellow-400 mb-2">Track A • 12 Weeks</div>
+          <h3 class="text-2xl font-bold uppercase text-white mb-3">Lean Muscle & V-Taper</h3>
+          <p class="text-sm text-zinc-400 mb-5 leading-relaxed">Focuses on upper-body width, shoulder & back development, core stability, and clean calorie surplus nutrition.</p>
+          <ul class="space-y-2.5 text-sm text-zinc-300 border-t border-zinc-800 pt-4">
+            <li>• Push / Pull / Legs or Upper-Lower split</li>
+            <li>• Progressive overload tracking log</li>
+            <li>• High-protein vegetarian & non-veg meal guides</li>
+          </ul>
+        </div>
+
+        <div class="glass-card rounded-2xl p-7 border-yellow-500/50">
+          <div class="text-xs font-bold uppercase tracking-wider text-emerald-400 mb-2">Track B • 8–16 Weeks</div>
+          <h3 class="text-2xl font-bold uppercase text-white mb-3">Fat Shred & Conditioning</h3>
+          <p class="text-sm text-zinc-400 mb-5 leading-relaxed">Combines resistance training with metabolic conditioning and daily step/cardio targets to drop inches sustainably.</p>
+          <ul class="space-y-2.5 text-sm text-zinc-300 border-t border-zinc-800 pt-4">
+            <li>• Full-body strength + HIIT finishers</li>
+            <li>• Waist, weight & progress photo check-ins</li>
+            <li>• Sustainable calorie-deficit routine</li>
+          </ul>
+        </div>
+
+        <div class="glass-card rounded-2xl p-7">
+          <div class="text-xs font-bold uppercase tracking-wider text-yellow-400 mb-2">Track C • Ongoing</div>
+          <h3 class="text-2xl font-bold uppercase text-white mb-3">Strength & Athletic Base</h3>
+          <p class="text-sm text-zinc-400 mb-5 leading-relaxed">Built for first-timers and fitness enthusiasts looking to master lifts safely, build stamina, and stay consistent.</p>
+          <ul class="space-y-2.5 text-sm text-zinc-300 border-t border-zinc-800 pt-4">
+            <li>• Posture, mobility & joint-safe mechanics</li>
+            <li>• Squat, press, hinge & pull fundamentals</li>
+            <li>• Flexible daily routine support</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Coaching & Floor Standards -->
+  <section class="py-20 px-4 sm:px-6 max-w-6xl mx-auto">
+    <div class="grid lg:grid-cols-2 gap-10 items-center">
+      <div>
+        <span class="text-yellow-500 text-xs font-bold uppercase tracking-widest">Culture & Discipline</span>
+        <h2 class="text-4xl sm:text-5xl font-bold uppercase text-white mt-1 mb-5">No Egos. Just Real Work.</h2>
+        <p class="text-zinc-400 text-sm sm:text-base leading-relaxed mb-6">
+          At <strong class="text-white">HYPER MUSCLE</strong>, every session is about showing up, moving with proper form, and beating last week's effort. Whether you are stepping onto a gym floor for the first time or pushing heavy sets, the environment keeps you focused.
+        </p>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div class="bg-zinc-900/90 border border-zinc-800 rounded-xl p-4">
+            <p class="font-bold text-white text-sm">Form-First Coaching</p>
+            <p class="text-xs text-zinc-400 mt-1">Learn safe setup and full range of motion before adding heavy loads.</p>
+          </div>
+          <div class="bg-zinc-900/90 border border-zinc-800 rounded-xl p-4">
+            <p class="font-bold text-white text-sm">Clean & Sanitized Floor</p>
+            <p class="text-xs text-zinc-400 mt-1">Organized racks, fresh air circulation, and clean workout zones.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="glass-card rounded-2xl p-7">
+        <h3 class="text-2xl font-bold uppercase text-white mb-5">What Every Member Gets</h3>
+        <div class="space-y-4 text-sm">
+          <div class="flex items-start justify-between gap-4 pb-3 border-b border-zinc-800">
+            <span class="text-zinc-200 font-medium">Initial Fitness & Goal Assessment</span>
+            <span class="text-yellow-400 font-semibold shrink-0">Included</span>
+          </div>
+          <div class="flex items-start justify-between gap-4 pb-3 border-b border-zinc-800">
+            <span class="text-zinc-200 font-medium">Workout Split & Exercise Guidance</span>
+            <span class="text-yellow-400 font-semibold shrink-0">Included</span>
+          </div>
+          <div class="flex items-start justify-between gap-4 pb-3 border-b border-zinc-800">
+            <span class="text-zinc-200 font-medium">Basic Nutrition & Hydration Tips</span>
+            <span class="text-yellow-400 font-semibold shrink-0">Included</span>
+          </div>
+          <div class="flex items-start justify-between gap-4">
+            <span class="text-zinc-200 font-medium">Monthly Progress Check-In</span>
+            <span class="text-yellow-400 font-semibold shrink-0">Included</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Timings & Schedule -->
+  <section id="timings" class="py-20 px-4 sm:px-6 bg-zinc-900/40 border-y border-zinc-900">
+    <div class="max-w-6xl mx-auto">
+      <div class="mb-12">
+        <span class="text-yellow-500 text-xs font-bold uppercase tracking-widest">Daily Hours</span>
+        <h2 class="text-4xl sm:text-5xl font-bold uppercase text-white mt-1">Gym Timings & Batches</h2>
+      </div>
+
+      <div class="overflow-x-auto glass-card rounded-2xl">
+        <table class="w-full text-left border-collapse text-sm">
+          <thead>
+            <tr class="border-b border-zinc-800 text-yellow-400 uppercase text-xs tracking-wider">
+              <th class="py-4 px-6">Session / Slot</th>
+              <th class="py-4 px-6">Time Window</th>
+              <th class="py-4 px-6">Days</th>
+              <th class="py-4 px-6">Best For</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-zinc-800/80 text-zinc-300">
+            <tr>
+              <td class="py-4 px-6 font-semibold text-white">Early Morning</td>
+              <td class="py-4 px-6">6:00 AM – 8:30 AM</td>
+              <td class="py-4 px-6">Mon – Sat</td>
+              <td class="py-4 px-6">Students, early risers & pre-work lifters</td>
+            </tr>
+            <tr>
+              <td class="py-4 px-6 font-semibold text-white">Late Morning</td>
+              <td class="py-4 px-6">8:30 AM – 11:30 AM</td>
+              <td class="py-4 px-6">Mon – Sat</td>
+              <td class="py-4 px-6">Unhurried sessions & flexible schedules</td>
+            </tr>
+            <tr>
+              <td class="py-4 px-6 font-semibold text-white">Afternoon / Mid-Day</td>
+              <td class="py-4 px-6">11:30 AM – 4:30 PM</td>
+              <td class="py-4 px-6">Mon – Sat</td>
+              <td class="py-4 px-6">Quiet floor & focused hypertrophy/cardio</td>
+            </tr>
+            <tr>
+              <td class="py-4 px-6 font-semibold text-white">Prime Evening</td>
+              <td class="py-4 px-6">4:30 PM – 10:00 PM</td>
+              <td class="py-4 px-6">Mon – Sat</td>
+              <td class="py-4 px-6">Post-college / post-work high-energy batches</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Interactive Goal & Calorie Estimator -->
+  <section id="calculator" class="py-20 px-4 sm:px-6 max-w-5xl mx-auto">
+    <div class="glass-card rounded-2xl p-6 sm:p-10">
+      <div class="mb-8">
+        <span class="text-yellow-500 text-xs font-bold uppercase tracking-widest">Interactive Tool</span>
+        <h2 class="text-3xl sm:text-4xl font-bold uppercase text-white mt-1">Quick Daily Calorie & Goal Guide</h2>
+        <p class="text-zinc-400 text-sm mt-2">Enter approximate numbers to get a rough daily calorie estimate for your goal.</p>
+      </div>
+
+      <div class="grid sm:grid-cols-3 gap-5 mb-6">
+        <div>
+          <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-2">Weight (kg)</label>
+          <input type="number" id="calcWeight" value="65" min="35" max="200" class="w-full bg-zinc-950 border border-zinc-800 rounded-xl px-4 py-3 text-sm text-white outline-none focus:border-yellow-500" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-2">Activity Level</label>
+          <select id="calcActivity" class="w-full bg-zinc-950 border border-zinc-800 rounded-xl px-4 py-3 text-sm text-white outline-none focus:border-yellow-500">
+            <option value="1.35">Light / Beginner</option>
+            <option value="1.55" selected>Moderate (3–5x/wk)</option>
+            <option value="1.75">Active / Heavy Training</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-2">Primary Goal</label>
+          <select id="calcGoal" class="w-full bg-zinc-950 border border-zinc-800 rounded-xl px-4 py-3 text-sm text-white outline-none focus:border-yellow-500">
+            <option value="cut">Fat Loss (-400 kcal)</option>
+            <option value="maintain">Maintain Weight</option>
+            <option value="bulk" selected>Lean Muscle Gain (+300 kcal)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 bg-zinc-950/90 border border-zinc-800 rounded-xl p-5">
+        <div>
+          <p class="text-xs uppercase tracking-wider text-zinc-400">Estimated Daily Target</p>
+          <p id="calcOutput" class="font-display text-3xl font-bold text-yellow-400 mt-1">~2,360 kcal / day</p>
+          <p id="calcProteinTip" class="text-xs text-zinc-400 mt-1">Aim for ~105g–130g protein daily alongside consistent workouts.</p>
+        </div>
+        <button onclick="calculateGoal()" class="bg-yellow-500 hover:bg-yellow-400 text-zinc-950 font-bold px-5 py-3 rounded-xl transition shrink-0">
+          Recalculate
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Membership Plans -->
+  <section id="plans" class="py-20 px-4 sm:px-6 bg-zinc-900/40 border-y border-zinc-900">
+    <div class="max-w-6xl mx-auto">
+      <div class="text-center max-w-2xl mx-auto mb-14">
+        <span class="text-yellow-500 text-xs font-bold uppercase tracking-widest">Simple Pricing</span>
+        <h2 class="text-4xl sm:text-5xl font-bold uppercase text-white mt-1">Membership Plans</h2>
+        <p class="text-zinc-400 text-sm mt-3">Sample demo pricing—replace with final Hyper Muscle rates before launch.</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- Monthly -->
+        <div class="glass-card rounded-2xl p-7 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-zinc-400">Flexible</span>
+            <h3 class="text-2xl font-bold uppercase text-white mt-1">Monthly Plan</h3>
+            <div class="my-5">
+              <span class="font-display text-4xl font-bold text-white">₹1,200</span>
+              <span class="text-zinc-400 text-sm"> / month</span>
+            </div>
+            <ul class="space-y-3 text-sm text-zinc-300 mb-8">
+              <li>✓ Full Gym Floor & Cardio Access</li>
+              <li>✓ General Trainer Guidance</li>
+              <li>✓ Morning & Evening Batch Access</li>
+            </ul>
+          </div>
+          <div class="space-y-2.5">
+            <button onclick="openPaymentModal('Monthly Plan', '₹1,200')" class="w-full bg-yellow-500 hover:bg-yellow-400 text-zinc-950 font-bold py-3 rounded-xl transition">
+              Pay via UPI QR
+            </button>
+            <button onclick="selectPlanForBooking('Monthly Plan (₹1,200)')" class="w-full bg-zinc-800 hover:bg-zinc-700 text-white text-sm font-semibold py-2.5 rounded-xl transition">
+              Enquire on WhatsApp
+            </button>
+          </div>
+        </div>
+
+        <!-- Quarterly -->
+        <div class="glass-card rounded-2xl p-7 flex flex-col justify-between border-yellow-500/60 relative gold-glow">
+          <div class="absolute -top-3.5 right-6 bg-yellow-500 text-zinc-950 text-xs font-extrabold uppercase px-3 py-1 rounded-full">
+            Most Popular
+          </div>
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-yellow-400">Recommended</span>
+            <h3 class="text-2xl font-bold uppercase text-white mt-1">Quarterly Pro</h3>
+            <div class="my-5">
+              <span class="font-display text-4xl font-bold text-yellow-400">₹3,000</span>
+              <span class="text-zinc-400 text-sm"> / 3 months</span>
+            </div>
+            <ul class="space-y-3 text-sm text-zinc-200 mb-8">
+              <li>✓ 90 Days Full Gym + Cardio + Functional</li>
+              <li>✓ Custom Workout Split & Diet Tips</li>
+              <li>✓ Monthly Body Progress Tracking</li>
+              <li>✓ Saves ₹600 vs Monthly</li>
+            </ul>
+          </div>
+          <div class="space-y-2.5">
+            <button onclick="openPaymentModal('Quarterly Pro', '₹3,000')" class="w-full bg-yellow-500 hover:bg-yellow-400 text-zinc-950 font-bold py-3 rounded-xl transition">
+              Pay via UPI QR
+            </button>
+            <button onclick="selectPlanForBooking('Quarterly Pro (₹3,000)')" class="w-full bg-zinc-800 hover:bg-zinc-700 text-white text-sm font-semibold py-2.5 rounded-xl transition">
+              Enquire on WhatsApp
+            </button>
+          </div>
+        </div>
+
+        <!-- Annual -->
+        <div class="glass-card rounded-2xl p-7 flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-wider text-zinc-400">Long-Term</span>
+            <h3 class="text-2xl font-bold uppercase text-white mt-1">Annual Beast</h3>
+            <div class="my-5">
+              <span class="font-display text-4xl font-bold text-white">₹9,500</span>
+              <span class="text-zinc-400 text-sm"> / 12 months</span>
+            </div>
+            <ul class="space-y-3 text-sm text-zinc-300 mb-8">
+              <li>✓ 12 Months Unlimited Floor Access</li>
+              <li>✓ Priority Trainer Form Check-Ins</li>
+              <li>✓ Seasonal Goal & Diet Adjustments</li>
+              <li>✓ Best Value Yearly Package</li>
+            </ul>
+          </div>
+          <div class="space-y-2.5">
+            <button onclick="openPaymentModal('Annual Beast', '₹9,500')" class="w-full bg-yellow-500 hover:bg-yellow-400 text-zinc-950 font-bold py-3 rounded-xl transition">
+              Pay via UPI QR
+            </button>
+            <button onclick="selectPlanForBooking('Annual Beast (₹9,500)')" class="w-full bg-zinc-800 hover:bg-zinc-700 text-white text-sm font-semibold py-2.5 rounded-xl transition">
+              Enquire on WhatsApp
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Member Stories -->
+  <section class="py-20 px-4 sm:px-6 max-w-6xl mx-auto">
+    <div class="mb-12">
+      <span class="text-yellow-500 text-xs font-bold uppercase tracking-widest">Member Feedback</span>
+      <h2 class="text-4xl sm:text-5xl font-bold uppercase text-white mt-1">What Lifters Say</h2>
+    </div>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="glass-card rounded-2xl p-6">
+        <p class="text-sm text-zinc-300 leading-relaxed mb-4">“Clean equipment, zero crowd drama, and practical guidance on lifting form. Consistency became much easier here.”</p>
+        <p class="text-xs font-bold uppercase tracking-wider text-yellow-400">Sample Member Review • Strength</p>
+      </div>
+      <div class="glass-card rounded-2xl p-6">
+        <p class="text-sm text-zinc-300 leading-relaxed mb-4">“Having separate cardio and strength zones makes evening workouts smooth even when the floor gets busy.”</p>
+        <p class="text-xs font-bold uppercase tracking-wider text-yellow-400">Sample Member Review • Fat Loss</p>
+      </div>
+      <div class="glass-card rounded-2xl p-6">
+        <p class="text-sm text-zinc-300 leading-relaxed mb-4">“Straightforward plans, helpful floor support, and a motivating crowd that pushes you to stay on track.”</p>
+        <p class="text-xs font-bold uppercase tracking-wider text-yellow-400">Sample Member Review • Muscle Gain</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. Direct WhatsApp Booking Form -->
+  <section id="booking" class="py-20 px-4 sm:px-6 bg-zinc-900/40 border-y border-zinc-900">
+    <div class="max-w-4xl mx-auto glass-card rounded-2xl p-6 sm:p-10">
+      <div class="mb-8">
+        <span class="text-yellow-500 text-xs font-bold uppercase tracking-widest">Instant Lead Capture</span>
+        <h2 class="text-3xl sm:text-4xl font-bold uppercase text-white mt-1">Book Trial Or Membership</h2>
+        <p class="text-zinc-400 text-sm mt-2">Fill out the form below to open a pre-filled WhatsApp enquiry for HYPER MUSCLE.</p>
+      </div>
+
+      <form onsubmit="sendWhatsAppBooking(event)" class="grid sm:grid-cols-2 gap-5">
+        <div>
+          <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-2">Full Name</label>
+          <input type="text" id="custName" required placeholder="Your name" class="w-full bg-zinc-950 border border-zinc-800 focus:border-yellow-500 rounded-xl px-4 py-3 text-sm text-white outline-none" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-2">Phone Number</label>
+          <input type="tel" id="custPhone" required placeholder="10-digit mobile number" class="w-full bg-zinc-950 border border-zinc-800 focus:border-yellow-500 rounded-xl px-4 py-3 text-sm text-white outline-none" />
+        </div>
+        <div>
+          <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-2">Selected Plan</label>
+          <select id="custPlan" class="w-full bg-zinc-950 border border-zinc-800 focus:border-yellow-500 rounded-xl px-4 py-3 text-sm text-white outline-none">
+            <option value="Free Trial Session">Free Trial Session</option>
+            <option value="Monthly Plan (₹1,200)">Monthly Plan (₹1,200)</option>
+            <option value="Quarterly Pro (₹3,000)">Quarterly Pro (₹3,000)</option>
+            <option value="Annual Beast (₹9,500)">Annual Beast (₹9,500)</option>
+          </select>
+        </div>
+        <div>
+          <label class="block text-xs font-semibold uppercase tracking-wider text-zinc-400 mb-2">Main Goal</label>
+          <select id="custGoal" class="w-full bg-zinc-950 border border-zinc-800 focus:border-yellow-500 rounded-xl px-4 py-3 text-sm text-white outline-none">
+            <option value="Muscle Gain">Muscle Gain</option>
+            <option value="Fat Loss & Conditioning">Fat Loss & Conditioning</option>
+            <option value="Strength & General Fitness">Strength & General Fitness</option>
+          </select>
+        </div>
+        <div class="sm:col-span-2 pt-2">
+          <button type="submit" class="w-full bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-bold py-3.5 rounded-xl transition">
+            Send Enquiry on WhatsApp
+          </button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- 10. FAQ Section -->
+  <section id="faq" class="py-20 px-4 sm:px-6 max-w-4xl mx-auto">
+    <div class="mb-10">
+      <span class="text-yellow-500 text-xs font-bold uppercase tracking-widest">Common Questions</span>
+      <h2 class="text-4xl sm:text-5xl font-bold uppercase text-white mt-1">Frequently Asked Questions</h2>
+    </div>
+
+    <div class="space-y-4">
+      <div class="glass-card rounded-xl p-5">
+        <h3 class="font-bold text-white text-base">I am a complete beginner. Can I join HYPER MUSCLE?</h3>
+        <p class="text-sm text-zinc-400 mt-2">Yes. Beginners start with foundational movement patterns, light-to-moderate resistance, and step-by-step guidance so you build confidence safely.</p>
+      </div>
+      <div class="glass-card rounded-xl p-5">
+        <h3 class="font-bold text-white text-base">How does UPI QR payment work?</h3>
+        <p class="text-sm text-zinc-400 mt-2">Select any plan, click Pay via UPI QR, scan the gym's QR code or copy the UPI ID, and share the payment confirmation on WhatsApp.</p>
+      </div>
+      <div class="glass-card rounded-xl p-5">
+        <h3 class="font-bold text-white text-base">Can I switch between morning and evening timings?</h3>
+        <p class="text-sm text-zinc-400 mt-2">Yes, members can train in either morning or evening slots depending on their daily schedule.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. Location & Footer -->
+  <footer class="bg-zinc-950 border-t border-zinc-900 py-14 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h2 class="font-display text-3xl font-bold uppercase text-white">HYPER <span class="text-yellow-500">MUSCLE</span></h2>
+        <p class="text-zinc-400 text-sm mt-2">Gym Location Placeholder — Add Hyper Muscle Address & Area Here</p>
+        <p class="text-zinc-400 text-sm mt-1">Open Mon – Sat • Morning & Evening Batches</p>
+      </div>
+      <div class="flex flex-wrap md:justify-end gap-4">
+        <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="bg-zinc-900 hover:bg-zinc-800 border border-zinc-700 text-white text-sm font-semibold px-5 py-3 rounded-xl transition">
+          Google Maps Link
+        </a>
+        <button onclick="openPaymentModal('Quick Fee Payment', 'Custom Amount')" class="bg-yellow-500 hover:bg-yellow-400 text-zinc-950 text-sm font-bold px-5 py-3 rounded-xl transition">
+          Open UPI QR Modal
+        </button>
+      </div>
+    </div>
+    <div class="max-w-6xl mx-auto mt-10 pt-6 border-t border-zinc-900 text-center text-xs text-zinc-500">
+      © 2026 HYPER MUSCLE. All Rights Reserved.
+    </div>
+  </footer>
+
+  <!-- 12. UPI QR Payment Modal -->
+  <div id="paymentModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+    <div class="glass-card rounded-2xl max-w-md w-full p-6 sm:p-7 relative border border-zinc-700">
+      <button onclick="closePaymentModal()" class="absolute top-4 right-4 text-zinc-400 hover:text-white text-xl font-bold">✕</button>
+      <span class="text-xs font-bold uppercase tracking-widest text-yellow-400">UPI QR Payment</span>
+      <h3 id="modalPlanTitle" class="text-2xl font-bold uppercase text-white mt-1">Quarterly Pro</h3>
+      <p class="text-sm text-zinc-400 mt-1">Amount: <span id="modalPlanPrice" class="text-white font-bold">₹3,000</span></p>
+
+      <div class="my-6 bg-white rounded-2xl p-5 flex flex-col items-center justify-center text-zinc-950">
+        <svg class="w-44 h-44" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect width="100" height="100" fill="white"/>
+          <rect x="8" y="8" width="26" height="26" stroke="#09090b" stroke-width="5"/>
+          <rect x="15" y="15" width="12" height="12" fill="#09090b"/>
+          <rect x="66" y="8" width="26" height="26" stroke="#09090b" stroke-width="5"/>
+          <rect x="73" y="15" width="12" height="12" fill="#09090b"/>
+          <rect x="8" y="66" width="26" height="26" stroke="#09090b" stroke-width="5"/>
+          <rect x="15" y="73" width="12" height="12" fill="#09090b"/>
+          <rect x="42" y="12" width="6" height="6" fill="#09090b"/>
+          <rect x="52" y="20" width="6" height="14" fill="#09090b"/>
+          <rect x="42" y="42" width="16" height="16" fill="#eab308"/>
+          <rect x="12" y="45" width="14" height="6" fill="#09090b"/>
+          <rect x="68" y="46" width="20" height="6" fill="#09090b"/>
+          <rect x="45" y="68" width="8" height="20" fill="#09090b"/>
+          <rect x="64" y="66" width="12" height="12" fill="#09090b"/>
+          <rect x="80" y="78" width="12" height="14" fill="#09090b"/>
+        </svg>
+        <p class="text-xs font-bold uppercase tracking-wider mt-2 text-zinc-700">Demo QR — Replace With Gym QR</p>
+      </div>
+
+      <div class="bg-zinc-950 border border-zinc-800 rounded-xl p-3 flex items-center justify-between text-xs mb-5">
+        <span class="text-zinc-400">UPI ID: <strong id="upiText" class="text-white">hypermuscle@upi</strong></span>
+        <button onclick="copyUpi()" class="text-yellow-400 hover:text-yellow-300 font-bold">Copy</button>
+      </div>
+
+      <button onclick="confirmPaymentOnWhatsApp()" class="w-full bg-emerald-500 hover:bg-emerald-400 text-zinc-950 font-bold py-3 rounded-xl transition">
+        Share Payment Proof on WhatsApp
+      </button>
+    </div>
+  </div>
+
+  <script>
+    // Replace with gym WhatsApp number including country code (e.g., 9198XXXXXXXX)
+    const GYM_WHATSAPP_NUMBER = "910000000000";
+
+    let activePlan = "Quarterly Pro";
+    let activePrice = "₹3,000";
+
+    function openPaymentModal(plan, price) {
+      activePlan = plan;
+      activePrice = price;
+      document.getElementById("modalPlanTitle").innerText = plan;
+      document.getElementById("modalPlanPrice").innerText = price;
+      const modal = document.getElementById("paymentModal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closePaymentModal() {
+      const modal = document.getElementById("paymentModal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function copyUpi() {
+      const upi = document.getElementById("upiText").innerText;
+      navigator.clipboard.writeText(upi);
+      alert("UPI ID copied: " + upi);
+    }
+
+    function selectPlanForBooking(planValue) {
+      const select = document.getElementById("custPlan");
+      for (let i = 0; i < select.options.length; i++) {
+        if (select.options[i].value === planValue) {
+          select.selectedIndex = i;
+          break;
+        }
+      }
+      document.getElementById("booking").scrollIntoView({ behavior: "smooth" });
+    }
+
+    function sendWhatsAppBooking(event) {
+      event.preventDefault();
+      const name = document.getElementById("custName").value.trim();
+      const phone = document.getElementById("custPhone").value.trim();
+      const plan = document.getElementById("custPlan").value;
+      const goal = document.getElementById("custGoal").value;
+
+      const msg = `Hi HYPER MUSCLE! Enquiry details:\n• Name: ${name}\n• Phone: ${phone}\n• Plan: ${plan}\n• Goal: ${goal}`;
+      const url = `https://wa.me/${GYM_WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+      window.open(url, "_blank");
+    }
+
+    function confirmPaymentOnWhatsApp() {
+      const msg = `Hi HYPER MUSCLE! I have completed payment for ${activePlan} (${activePrice}). Sharing screenshot here.`;
+      const url = `https://wa.me/${GYM_WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+      window.open(url, "_blank");
+    }
+
+    function calculateGoal() {
+      const weight = parseFloat(document.getElementById("calcWeight").value) || 65;
+      const mult = parseFloat(document.getElementById("calcActivity").value) || 1.55;
+      const goal = document.getElementById("calcGoal").value;
+
+      let tdee = weight * 22 * mult;
+      if (goal === "cut") tdee -= 400;
+      if (goal === "bulk") tdee += 300;
+      const rounded = Math.max(1200, Math.round(tdee / 10) * 10);
+
+      const minProtein = Math.round(weight * 1.6);
+      const maxProtein = Math.round(weight * 2.0);
+
+      document.getElementById("calcOutput").innerText = `~${rounded.toLocaleString("en-IN")} kcal / day`;
+      document.getElementById("calcProteinTip").innerText = `Rough daily protein target: ~${minProtein}g–${maxProtein}g along with regular workouts.`;
+    }
+
+    calculateGoal();
+  </script>
+</body>
+</html>
